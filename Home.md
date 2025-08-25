@@ -11,7 +11,7 @@
 pydantic-settings python-multipart langchain langgraph rank-bm25 pgvector`
 
 3) 셸 진입
-poetry shell
+`poetry shell`
 
 4) 앱 스켈레톤
 `mkdir -p app`
@@ -19,6 +19,8 @@ poetry shell
 
 5) 부팅 확인
 `poetry run uvicorn app.main:app --reload`
+
+- python 3.12 버전에서 사용중
 
 
 ### 요구 스택
