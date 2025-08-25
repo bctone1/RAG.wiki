@@ -27,7 +27,9 @@ pydantic-settings python-multipart langchain langgraph rank-bm25 pgvector`
 `poetry run uvicorn app.main:app --reload`
 
 - python 3.12 버전에서 사용중
-- 설치는 pyproject.toml + poetry.lock로 관리하고 poetry install로 끝.
+- 설치는 pyproject.toml + poetry.lock로 관리하고 poetry install로 끝
+- 기본적으로 `requirements.txt`는 불필요. 다만 pip 전용 환경·레거시 배포 시 export해서 사용
+- `poetry.lock` 은 꼭 Commit 할 것
 
 ### 요구 스택
 FastAPI + SQLAlchemy + LangChain/LangGraph + pgvector
