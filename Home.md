@@ -7,6 +7,7 @@
 - sdist·wheel 빌드와 PyPI 배포
 
 스크립트 실행(poetry run, poetry shell)
+
 **/RAG** (루트)디렉토리에서 시작해야 함
 1) 초기화
 `poetry init -n`
