@@ -1,7 +1,12 @@
 
 
 ### Poetry (파이썬 패키지·의존성·가상환경·빌드·배포 관리 CLI 도구) 사용 설치
+- pyproject.toml 기반 의존성 선언과 잠금(poetry.lock)
+- 가상환경 자동 생성·관리
+- 패키지 추가/제거/업데이트
+- sdist·wheel 빌드와 PyPI 배포
 
+스크립트 실행(poetry run, poetry shell)
 **/RAG** (루트)디렉토리에서 시작해야 함
 1) 초기화
 `poetry init -n`
